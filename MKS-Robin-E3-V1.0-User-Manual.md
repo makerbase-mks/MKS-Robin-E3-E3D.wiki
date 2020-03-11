@@ -5,7 +5,7 @@ MKS Robin E3 32Bit Control Board, integrated TMC2209 UART Mode, Support SENSORLE
 - ARM® 32-bit Cortex®-M3 CPU STM32F103RCT6, 72 MHz maximum frequency
 - Dcin-Dc5v use MP1584EN, 3A, 1.5MHz, 28V Step-Down Converter
 - HOT-BED use HY3403D, parameters is 30V/100A
-- HOT-END and FAN use HY1403D, parameters is 30V/42A
+- HOT-END use HY1403D, parameters is 30V/42A
 - 2 NTC100K Temperature measurement
 - Integrated 5 TMC2209 UART Mode drive and Support SENSORLESS_HOMING
 - 3D TOUCH leveling
