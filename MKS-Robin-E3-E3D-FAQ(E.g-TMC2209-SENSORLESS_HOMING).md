@@ -1,5 +1,5 @@
 # TMC2209 SENSORLESS_HOMING
-- If you need use this function, well, you need the following:
+If you need use this function, well, you need the following:
 - The first, shorting cap connection DIAG and Drive IC Power select 3.3V power(Robin E3 TMC2209 drive is 3.3V power, but Robin E3D yon need select 3.3V power. In other word, MKS Gen_L V2.0/V2.1, MKS SGEN_L board's need setting the same)
 ![Robin E3 DIAG](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/FAQ/MKS%20Robin%20E3%20DIAG.png)
 ![Robin E3D DIAG](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/FAQ/MKS%20Robin%20E3D%20DIAG.png)
