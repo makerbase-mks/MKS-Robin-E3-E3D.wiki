@@ -7,10 +7,10 @@ MKS Robin E3D 32Bit Control Board, integrated 5 AXIS interface, motherboards's s
 - HOT-BED use HY3403D, parameters is 30V/100A
 - HOT-END use HY1403D, parameters is 30V/42A
 - 2 NTC100K Temperature measurement
-- Integrated 5 AXIS interface
+- Integrated 4 AXIS interface
 - 3D TOUCH leveling
 - Filament detection
-- Support Neopixel light strip, WB2810 and so on
+- Support Neopixel light strip, W2812B and so on
 - Support Ender3 LCD12864 display and CR-10 LCD12864 display
 - Marlin2.0 firmware
 - TF card update firmware
