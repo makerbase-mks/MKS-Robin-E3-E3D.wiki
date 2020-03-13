@@ -7,7 +7,7 @@ MKS Robin E3 32Bit Control Board, integrated TMC2209 UART Mode, Support SENSORLE
 - HOT-BED use HY3403D, parameters is 30V/100A
 - HOT-END use HY1403D, parameters is 30V/42A
 - 2 NTC100K Temperature measurement
-- Integrated 5 TMC2209 UART Mode drive and Support SENSORLESS_HOMING
+- Integrated 4 TMC2209 UART Mode drive and Support SENSORLESS_HOMING
 - 3D TOUCH leveling
 - Filament detection
 - Support Neopixel light strip, WB2810 and so on
