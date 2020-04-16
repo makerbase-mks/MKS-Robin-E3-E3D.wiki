@@ -1,4 +1,4 @@
-- 1. short DIAG(axis use sensorless_homing function) and set Drive IC Power to 3.3V 
+- 1. short DIAG(axis use sensorless_homing function) and set Drive IC Power to 3.3V(MKS Robin E3D) 
 ![Robin E3 DIAG](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/FAQ/MKS%20Robin%20E3%20DIAG.png)
 ![Robin E3D DIAG](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/FAQ/MKS%20Robin%20E3D%20DIAG.png)
 
