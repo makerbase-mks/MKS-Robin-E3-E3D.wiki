@@ -14,6 +14,6 @@
     - Set board type: BOARD_MKS_ROBIN_E3D      in configuration.h file
 
 # Update marlin firmware
-- Cpoy Robin_e3.bin file to TF card 【The path is: Marlin -> .pio - > build -> mks_robin_e3(or mks_robin_e3d)】
+- Cpoy Robin_e3.bin file to TF card [The path is: Marlin -> .pio - > build -> mks_robin_e3(or mks_robin_e3d)]
 - Reset or repower on update firmware
 
