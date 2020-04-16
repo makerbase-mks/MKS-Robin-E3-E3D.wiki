@@ -1,4 +1,4 @@
-Preparation:set tmc2209 driver mode UART, Reference [click here](https://www.youtube.com/watch?v=vSgcH2wjCwY&t=55s)
+Before enable sensorless_homing function,tmc2209 need work on UART mode, how to set uart mode video:[click here](https://www.youtube.com/watch?v=vSgcH2wjCwY&t=55s)
 - 1. short DIAG(axis use sensorless_homing function) and set Drive IC Power to 3.3V(MKS Robin E3D) 
 ![Robin E3 DIAG](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/FAQ/MKS%20Robin%20E3%20DIAG.png)
 ![Robin E3D DIAG](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/FAQ/MKS%20Robin%20E3D%20DIAG.png)
