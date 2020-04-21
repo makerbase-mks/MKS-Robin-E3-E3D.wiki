@@ -10,12 +10,12 @@
     - platformio.ini："default_envs = **mks_robin_e3**"
     - configuration.h:"#define MOTHERBOARD **BOARD_MKS_ROBIN_E3**"
     - configuration.h:"#define SERIAL_PORT **-1**"  
-    - configuration.h:enable and set value "#define SERIAL_PORT_2 **1**"
+    - configuration.h:enable and set "#define SERIAL_PORT_2 **1**"
   - MKS Robin E3D
     - platformio.ini："default_envs = **mks_robin_e3**"
     - configuration.h:"#define MOTHERBOARD **BOARD_MKS_ROBIN_E3D**"
     - configuration.h:"#define SERIAL_PORT **-1**"  
-    - configuration.h:enable and set value "#define SERIAL_PORT_2 **1**"
+    - configuration.h:enable and set "#define SERIAL_PORT_2 **1**"
 # Update marlin firmware
 - Copy Robin_e3.bin file to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_e3(or mks_robin_e3d)]
 - Reset or repower on update firmware
