@@ -1,6 +1,8 @@
 # Board connect
 - This method is suitable connect for MKS UPS12V and UPS24V
 - Wiring diagram
+![MKS_Robin_E3D_V1_UPS](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3D/MKS_Robin_E3D_V1_UPS.jpg)
+
 
 # Firmware setting
 - Enable #define POWER_LOSS_RECOVERY in configuration_adv.h
