@@ -9,9 +9,13 @@
   - MKS Robin E3
     - Set env: mks_robin_e3       in platformio.ini file
     - Set board type: BOARD_MKS_ROBIN_E3      in configuration.h file
+    - Set SERIAL_PORT to -1       in configuration.h file
+    - Set SERIAL_PORT_2 to 1       in configuration.h file
   - MKS Robin E3D
     - Set env: mks_robin_e3       in platformio.ini file
     - Set board type: BOARD_MKS_ROBIN_E3D      in configuration.h file
+    - Set SERIAL_PORT to -1       in configuration.h file
+    - Set SERIAL_PORT_2 to 1       in configuration.h file
 
 # Update marlin firmware
 - Copy Robin_e3.bin file to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_e3(or mks_robin_e3d)]
