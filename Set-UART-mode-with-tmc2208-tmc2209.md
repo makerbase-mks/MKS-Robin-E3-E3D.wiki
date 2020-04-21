@@ -1,7 +1,8 @@
 # Board jumper set
 - Use a jumper cap to short the SPI / UART side and the third pin. You can also check the silkscreen on the back of the motherboard about the Mode jumper settings
 - Need to use UART mode axis, use jumper cap to connect accordingly
-- We use TMC2209 Uart mode for X Y Z E0 axis
+- We use TMC2209 Uart mode for X Y Z E0 axis, follows：
+![MKS_Robin_E3D_UART](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3D/MKS_Robin_E3D_V1_UART.png)
 
 # Firmware set
 - Set DRIVER_TYPE in configuration.h file
