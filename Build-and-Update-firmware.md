@@ -7,10 +7,10 @@
 - You can download marlin2.0 firmware for ender3. [click download](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/tree/master/firmware/marlin2.0%20for%20Ender3)
 - You can download official marlin2.0 from here [Download Marlin 2.x.x](https://marlinfw.org/meta/download/)
   - MKS Robin E3
-    - Set env: mks_robin_e3       in platformio.ini file
-    - Set board type: BOARD_MKS_ROBIN_E3      in configuration.h file
-    - Set SERIAL_PORT to -1       in configuration.h file
-    - Set SERIAL_PORT_2 to 1       in configuration.h file
+    - platformio.ini："default_envs = **mks_robin_e3**"
+    - configuration.h:"#define MOTHERBOARD **BOARD_MKS_ROBIN_E3**"
+    - configuration.h:"#define SERIAL_PORT **-1**"  
+    - configuration.h:enable and set value "#define SERIAL_PORT_2 **1**"
   - MKS Robin E3D
     - Set env: mks_robin_e3       in platformio.ini file
     - Set board type: BOARD_MKS_ROBIN_E3D      in configuration.h file
