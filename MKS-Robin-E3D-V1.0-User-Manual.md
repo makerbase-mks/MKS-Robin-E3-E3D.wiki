@@ -1,5 +1,5 @@
 # Product introduction
-MKS Robin E3D 32Bit Control Board, integrated 5 AXIS interface, motherboards's size are compatible with Ender3 machines, CR-10 machines.SUpport connect MKS TFT by AUX-1.Support MKS TMC2209 V2.0, can use Support SENSORLESS_HOMING function (Drive IC Power must select 3.3V)...
+MKS Robin E3D 32Bit Control Board, integrated 4 AXIS interface, motherboards's size are compatible with Ender3 machines, CR-10 machines.SUpport connect MKS TFT by AUX-1.Support MKS TMC2209 V2.0, can use Support SENSORLESS_HOMING function (Drive IC Power must select 3.3V)...
 
 # Features
 - ARM® 32-bit Cortex®-M3 CPU STM32F103RCT6, 72 MHz maximum frequency
@@ -10,7 +10,7 @@ MKS Robin E3D 32Bit Control Board, integrated 5 AXIS interface, motherboards's s
 - Integrated 4 AXIS interface
 - 3D TOUCH leveling
 - Filament detection
-- Support Neopixel light strip, W2812B and so on
+- Support Neopixel light strip, WS2812B and so on
 - Support Ender3 LCD12864 display and CR-10 LCD12864 display
 - Marlin2.0 firmware
 - TF card update firmware
