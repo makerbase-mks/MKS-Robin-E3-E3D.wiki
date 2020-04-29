@@ -10,6 +10,7 @@
   - #define Y_DRIVER_TYPE  TMC2130
   - #define Z_DRIVER_TYPE  TMC2130
   - #define E0_DRIVER_TYPE TMC2130
+- ENABLE TMC_USE_SW_SPI in configuration_adv.h file
 - Set CURRENT in configuration_adv.h file
   - Search for HAS_TRINAMIC_CONFIG
   - Set X Y Z E axis current, we are use default
