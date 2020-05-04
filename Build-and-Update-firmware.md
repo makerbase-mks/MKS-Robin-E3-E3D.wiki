@@ -12,7 +12,7 @@
     - configuration.h:"#define SERIAL_PORT **-1**"  
     - configuration.h:enable and set "#define SERIAL_PORT_2 **1**"
   - MKS Robin E3D
-    - platformio.ini："default_envs = **mks_robin_e3d**"
+    - platformio.ini："default_envs = **mks_robin_e3**"
     - configuration.h:"#define MOTHERBOARD **BOARD_MKS_ROBIN_E3D**"
     - configuration.h:"#define SERIAL_PORT **-1**"  
     - configuration.h:enable and set "#define SERIAL_PORT_2 **1**"
