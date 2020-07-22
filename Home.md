@@ -1,1 +1,12 @@
 Welcome to the MKS-Robin-E3-E3D wiki!
+- MKS Robin E3 V1.0 User Manual. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/MKS-Robin-E3-V1.0-User-Manual)
+- MKS Robin E3D V1.0 User Manual. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/MKS-Robin-E3D-V1.0-User-Manual)
+- Build and Update firmware. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Build-and-Update-firmware)
+- Can't connect to computer by USB. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Can't-connect-to-computer-by-USB)
+- Sensorless_homing with tmc2209. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Sensorless_homing-with-tmc2209)
+- Set SPI mode with TMC2130. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Set-SPI-mode-with-TMC2130)
+- Set UART mode with tmc2208 tmc2209. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Set-UART-mode-with-tmc2208-tmc2209)
+- Upgrade with MKS PWC. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Upgrade-with-MKS-PWC)
+- Upgrade with MKS TFT Series. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Upgrade-with-MKS-TFT-Series)
+- Upgrade with MKS UPS. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Upgrade-with-MKS-UPS)
+- Upgrade with Neopixel lights. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Upgrade-with-Neopixel-lights)
