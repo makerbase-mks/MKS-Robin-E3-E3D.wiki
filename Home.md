@@ -1,12 +1,25 @@
-Welcome to the MKS-Robin-E3-E3D wiki!
-- MKS Robin E3 V1.0 User Manual. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/MKS-Robin-E3-V1.0-User-Manual)
-- MKS Robin E3D V1.0 User Manual. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/MKS-Robin-E3D-V1.0-User-Manual)
-- Build and Update firmware. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Build-and-Update-firmware)
-- Can't connect to computer by USB. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Can't-connect-to-computer-by-USB)
-- Sensorless_homing with tmc2209. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Sensorless_homing-with-tmc2209)
-- Set SPI mode with TMC2130. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Set-SPI-mode-with-TMC2130)
-- Set UART mode with tmc2208 tmc2209. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Set-UART-mode-with-tmc2208-tmc2209)
-- Upgrade with MKS PWC. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Upgrade-with-MKS-PWC)
-- Upgrade with MKS TFT Series. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Upgrade-with-MKS-TFT-Series)
-- Upgrade with MKS UPS. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Upgrade-with-MKS-UPS)
-- Upgrade with Neopixel lights. [click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/wiki/Upgrade-with-Neopixel-lights)
+# Welcome to the MKS-Robin-E3-E3D wiki!
+
+### Brief introduction
+MKS Robin E3 E3D 32Bit Control Board 3D Printer parts with tmc2209 Uart mode driver For Creality Ender 3 CR-10
+
+# Contents
+- Hardware description
+  - [Robin E3 Wiring Pinout and Size](Robin_E3)
+  - [Robin E3D Wiring Pinout and Size](Robin_E3D)
+  - [Comparison between MKS Robin E3 and MKS Robin E3D](Comparison)
+- [Marlin firmware](Marlin_firmware)
+- Configuring the hardware
+  - [MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
+  - [MKS TMC2209 V2.0](Drivers_MKS_TMC2209)
+  - [MKS TMC2130](Drivers_MKS_TMC2130)
+  - [MKS TFT24/35/70](Display_MKS_TFT24_35_70)
+  - [LCD12864/2004](LCD12864_2004)
+  - [3D Touch](3D_TOUCH)
+  - [MKS PWC](MKS_PWC)
+  - [MKS UPS](MKS_UPS)
+  - [MKS FES](MKS_FES)
+  - [Neopixel lights](Neopixel_lights)
+- [Video Tutorials](Video_Tutorials)
+- Extended use
+- FAQ
