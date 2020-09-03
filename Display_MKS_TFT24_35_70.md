@@ -1,0 +1,30 @@
+# How to buy
+- MKS TFT35 on Aliexpress  [MKS TFT35](https://www.aliexpress.com/item/32891320510.html)
+
+- MKS TFT70 on Aliexpress  [MKS TFT70](https://www.aliexpress.com/item/32890948123.html)
+
+# Video Tutorials
+- Used on MKS Robin E3/E3D motherboard. It can be referred to [MKS TFT35 test](https://www.youtube.com/watch?v=EWMw57MFD3c)
+
+# Motherboard connect
+- MKS TFT35 connect MKS Robin E3/E3D motherboard by **AUX-1**
+
+# Test
+- MKS TFT35 and MKS Robin E3/E3D each has its own firmware.Before test, MKS TFT35 and MKS Robin E3/E3D must have refresh firmware.
+
+- IF you use official marlin on MKS Robin E3/E3D,you need change parameters suitable for communication with MKS TFT35:
+    - Set #define SERIAL_PORT **-1**  in configuration.h
+    - Set #define SERIAL_PORT_2 **3**   in configuration.h
+
+- When testing or using MKS TFT35, MKS Robin E3/E3D should not be connected with USB cable because of serial port conflict
+
+- Test process
+  - Send Gcode M114 by MKS TFT35: **Settings** -> **Config** -> **Gcode**  send M114
+  - If not ok,you will get nothing,change **Baud rate**:**Settings** -> **Config** -> **Baud rate config** 
+  - Then send Gcode M114 again,until you get info like this: 
+```
+        OK
+        X:0.00 Y:0.00 Z:0.00 E:0.00 Count X:0 Y:0 Z:0
+        OK 
+```
+  - If always unsuccessful,maybe you need refresh firmware of the motherboard.
