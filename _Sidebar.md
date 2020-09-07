@@ -17,5 +17,4 @@
   - [MKS FES](MKS_FES)
   - [Neopixel lights](Neopixel_lights)
 - [Video Tutorials](Video_Tutorials)
-- Extended use
-- FAQ
+- [FAQ Tutorials](FAQ_Tutorials)
