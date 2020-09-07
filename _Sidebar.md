@@ -1,7 +1,7 @@
 - Hardware description
-  - [Robin E3 Wiring Pinout and Size](Robin_E3)
-  - [Robin E3D Wiring Pinout and Size](Robin_E3D)
-  - [Comparison between MKS Robin E3 and MKS Robin E3D](Comparison)
+  - [Robin E3](Robin_E3)
+  - [Robin E3D](Robin_E3D)
+  - [Comparison](Comparison)
 - [Marlin firmware](Marlin_firmware)
 - Configuring the hardware
   - [MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
