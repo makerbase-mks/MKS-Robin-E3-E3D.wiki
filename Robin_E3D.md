@@ -15,10 +15,6 @@ MKS Robin E3D 32Bit Control Board, integrated 4 AXIS interface, motherboards's s
 - Marlin2.0 firmware
 - TF card update firmware
 
-# Board display
-![MKS Robin E3D V1.0 TOP](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3D/MKS_Robin_E3D_V1_TOP.png)
-![MKS Robin E3D V1.0 BOTTOM](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3D/MKS_Robin_E3D_V1_BOTTOM.png)
-
 # Dimensions
 ![MKS Robin E3D V1.0 SIZE](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3D/MKS_Robin_E3D_V1_SIZE.png)
 # Pin
