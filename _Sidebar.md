@@ -4,7 +4,8 @@
   - [Comparison](Comparison)
 - [Marlin firmware](Marlin_firmware)
 - Configuring the hardware
-  - [TMC2209 on MKS Robin E3](Robin_E3_MKS_TMC2209)
+  - MKS Robin E3
+    - [TMC2209 onboard](Robin_E3_MKS_TMC2209)
   - MKS Robin E3D
     - [MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
     - [MKS TMC2209 V2.0](Drivers_MKS_TMC2209)
