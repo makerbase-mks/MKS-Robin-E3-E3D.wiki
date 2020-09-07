@@ -15,10 +15,6 @@ MKS Robin E3 32Bit Control Board, integrated TMC2209 UART Mode, Support SENSORLE
 - Marlin2.0 firmware
 - TF card update firmware
 
-# Board display
-![MKS Robin E3 V1.0 TOP](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3/MKS_Robin_E3_V1_TOP.png)
-![MKS Robin E3 V1.0 BOTTOM](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3/MKS_Robin_E3_V1_BOTTOM.png)
-
 # Dimensions
 ![MKS Robin E3 V1.0 SIZE](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3/MKS_Robin_E3_V1_SIZE.png)
 # Pin
