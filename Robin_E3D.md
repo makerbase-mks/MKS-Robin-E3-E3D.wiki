@@ -25,11 +25,3 @@ MKS Robin E3D 32Bit Control Board, integrated 4 AXIS interface, motherboards's s
 ![MKS Robin E3D V1.0 PIN](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3D/MKS_Robin_E3D_V1_PIN.png)
 # Board wiring diagram
 ![MKS Robin E3D V1.0 WIRING](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/Image/Robin%20E3D/MKS_Robin_E3D_V1_WIRING.png)
-# Firmware
-- Support Marlin 2.0
-- You can update firmware by bin file for Ender3 machines.[click here](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/tree/master/firmware/firmware%20bin%20for%20Ender3(TMC2209))
-# Note
-- Board power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
-- Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
-- For more product dynamic information and tutorial materials, you can always follow MKS's Facebook and GitHub and YouTube. Thank you!
-![](https://github.com/makerbase-mks/MKS-Robin-Nano/blob/master/hardware/Image/MKS_FGA.png)
