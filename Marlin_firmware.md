@@ -1,22 +1,39 @@
-# Install Vscode and Platformio
-- How to edit build and upload  marlin 2.0 with [VsCode and PlatformIO](https://www.youtube.com/watch?v=KZZXaDGCWpo)
-- 如何使用Vscode 和PlatformIO编译上传Marlin2.0 [点击这里](https://www.bilibili.com/video/BV1XK4y1C7k5/)
+# Install Visual Studio Code
+- Before starting to edit Marlin, we recommend that you install a good code editor - Visual Studio Code. You can even compile Marlin directly from it.
 
-# Marlin firmware
-- You can direct use bin file for Ender3 machines. [Down Robin E3 bin](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/tree/master/firmware/firmware%20bin%20for%20Ender3(TMC2209)) 
-- You can download marlin2.0 firmware for ender3. [click download](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/tree/master/firmware/marlin2.0%20for%20Ender3)
-- You can download official marlin2.0 from here [Marlin 2.x.x](https://marlinfw.org/meta/download/) and configure 
-  - MKS Robin E3
-    - platformio.ini："default_envs = **mks_robin_e3**"
-    - configuration.h:"#define MOTHERBOARD **BOARD_MKS_ROBIN_E3**"
-    - configuration.h:"#define SERIAL_PORT **-1**"  
-    - configuration.h:enable and set "#define SERIAL_PORT_2 **1**"
-  - MKS Robin E3D
-    - platformio.ini："default_envs = **mks_robin_e3**"
-    - configuration.h:"#define MOTHERBOARD **BOARD_MKS_ROBIN_E3D**"
-    - configuration.h:"#define SERIAL_PORT **-1**"  
-    - configuration.h:enable and set "#define SERIAL_PORT_2 **1**"
+- Visual Studio Code can be freely downloaded, after you have edited Marlin and the necessary parameters,you can compile it and upload your new firmware to the printer.
+
+- How to install Visual Studio Code and PlatformIO,edit and compile marlin,you can find from [marlinfw.org](https://marlinfw.org/docs/basics/install_platformio_vscode.html)
+
+# Download Marlin
+After install VScode, you should download the Marlin source code. There are three ways to get Marlin source code.
+
+- You can download the version of MKS from here [MKS Robin E3-E3D marlin2.0 for Ender3](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/tree/master/firmware/marlin2.0%20for%20Ender3),
+We suggest you download it because configure(platformio.ini,configuration.h) is suitable for MKS Robin E3 or E3D board.
+
+- You can download official marlin from here [Marlin 2.x.x](https://marlinfw.org/meta/download/),
+we usually download the firmware LATEST RELEASE, just below the word DOWNLOAD. There, click on the 2.0.x.zip link.
+
+- You can use MKS TOOL to download marlin from here [MKS TOOL](https://baizhongyun.cn/home/mkstoolview),
+You can directly configure the firmware with the desired parameters from your browser and download it later.
+
+- If you want not change and your machine is Ender3, so, you can download [Robin_e3.bin](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/tree/master/firmware/marlin2.0.6%20bin) file directly and copy it to TF card root path and update it
+
+
+# Configure and compile
+- IF you download official marlin,you need change parameters suitable for MKS SGEN_L V2.0 board:
+  - platformio.ini："default_envs = **mks_robin_e3**"
+  - configuration.h: Setting MOTHERBOARD
+    - Use MKS Robin E3: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3**"
+    - Use MKS Robin E3: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3D**"
+  - configuration.h:"#define SERIAL_PORT **-1**"
+  - configuration.h:"#define SERIAL_PORT_2 **1**" // for communication with MKS TFT series
+
+- IF you download the version of MKS, the configure is ok, you only change Motherboard type according to your board
+
+- You can configure the firmware with the desired parameters, [Reference documents](https://marlinfw.org/docs/configuration/configuration.html),
+
 # Update marlin firmware
-- Copy Robin_e3.bin file to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_e3(or mks_robin_e3d)]
-- Reset or repower on update firmware
+- After compile marlin firmware,copy "**Robin_e3.bin**" file to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_e3]
 
+- Reset or repower on update firmware
