@@ -21,7 +21,7 @@
     ```
 
   - Set current and microsteps
-    - Configuration_adv.h:#define X_CURRENT 800 //Set current to 8001.414 ma,peak current=Value1.414
+    - Configuration_adv.h:#define X_CURRENT 800 //Set current to 800 1.414 ma,peak current=Value1.414
     - Configuration_adv.h:#define X_MICROSTEPS 16 //Set MICROSTEPS, 16 recommended
 
   - Enable low-speed Stealthchop,high-speed Spreadcycle
