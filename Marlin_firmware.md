@@ -17,11 +17,11 @@ we usually download the firmware LATEST RELEASE, just below the word DOWNLOAD. T
 - You can use MKS TOOL to download marlin from here [MKS TOOL](https://baizhongyun.cn/home/mkstoolview),
 You can directly configure the firmware with the desired parameters from your browser and download it later.
 
-- If you want not change and your machine is Ender3, so, you can download [Robin_e3.bin](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/tree/master/firmware/marlin2.0.6%20bin) file directly and copy it to TF card root path and update it
+- If you don't want to change and your machine is Ender3, so, you can download [Robin_e3.bin](https://github.com/makerbase-mks/MKS-Robin-E3-E3D/tree/master/firmware/marlin2.0.6%20bin) file directly and copy it to root directory of TF card and update it
 
 
 # Configure and compile
-- IF you download official marlin,you need change parameters suitable for MKS SGEN_L V2.0 board:
+- IF you download official marlin,you need change parameters suitable for MKS Robin E3 or E3D board:
   - platformio.ini："default_envs = **mks_robin_e3**"
   - configuration.h: Setting MOTHERBOARD
     - Use MKS Robin E3: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3**"
@@ -29,11 +29,11 @@ You can directly configure the firmware with the desired parameters from your br
   - configuration.h:"#define SERIAL_PORT **-1**"
   - configuration.h:"#define SERIAL_PORT_2 **1**" // for communication with MKS TFT series
 
-- IF you download the version of MKS, the configure is ok, you only change Motherboard type according to your board
+- IF you download the version of MKS, the basic configure is ok, you only change motherboard type according to your board
 
 - You can configure the firmware with the desired parameters, [Reference documents](https://marlinfw.org/docs/configuration/configuration.html),
 
-# Update marlin firmware
-- After compile marlin firmware,copy "**Robin_e3.bin**" file to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_e3]
+# Update firmware
+- After compile firmware, copy "**Robin_e3.bin**" file to root directory of TF card [from: Marlin -> .pio - > build -> mks_robin_e3]
 
 - Reset or repower on update firmware
