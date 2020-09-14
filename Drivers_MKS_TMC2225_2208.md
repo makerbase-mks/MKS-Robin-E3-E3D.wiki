@@ -1,5 +1,3 @@
-For MKS Robin E3D.
-
 MKS TMC2208 and MKS TMC2225 are used in exactly the same way.The only difference between TMC2225 and TMC2208 is package.The package of TMC2225 is HTSSOP,and the package of TMC2208 is QFN, so TMC2225 have better heat dissipation performance.
 
 # How to buy
