@@ -1,6 +1,4 @@
-For MKS Robin E3D
-
-Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same time,tmc2209 have better heat dissipation,support bigger current,support sensorless-homing function.
+Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same time, tmc2209 have better heat dissipation, support bigger current, support sensorless-homing function.
 
 # How to buy
 - MKS TMC2209 on Aliexpress  [MKS TMC2209](https://www.aliexpress.com/item/33043140087.html)
@@ -41,20 +39,24 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
      O=O O  M2
      O O 
   ```
+
 - Uart mode firmware set
   - Enable EEPROM to store parameters set by LCD
     -  Configuration.h:#define EEPROM_SETTINGS
+
   - Enable uart mode
     -  Configuration.h:#define X_DRIVER_TYPE  TMC2209
+
   - Set current and microsteps
     -  Configuration_adv.h:#define X_CURRENT       800   //Set current to 800*1.414 ma,peak current=Value*1.414
     -  Configuration_adv.h:#define X_MICROSTEPS    16    //Set MICROSTEPS, 16 recommended
-  - Enable low-speed Stealthchop,high-speed Spreadcycle
+
+  - Enable low-speed Stealthchop, high-speed Spreadcycle
     -  Configuration_adv.h:#define HYBRID_THRESHOLD      //enable HYBRID_THRESHOLD
     -  Configuration_adv.h:#define X_HYBRID_THRESHOLD     100  //Set the speed of mode conversion
 
 - Uart mode test
-  - You can send to the board  M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok,you will get nothing,if ok,you will get info like this: 
+  - You can send to the board M122 test uart mode is ok or not(need enable #define TMC_DEBUG in configuration_adv.h file). If not ok, you will get nothing, if ok, you will get info like this: 
     ```
     Testing X connection... OK
     Testing Y connection... OK
@@ -86,10 +88,13 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
     - Jumper cap set "**X-**"
 
 - Sensorless-homing firmware set
-    - First you need finish uart mode firmware setting,after that, you need set:1.Change CHOPPER_TIMING CHOPPER 2.Enable Sensorless_homing 3.Change X_STALL_SENSITIVITY    
+    - First you need finish uart mode firmware setting,after that, you need set:1.Change CHOPPER_TIMING CHOPPER 2.Enable Sensorless_homing 3.Change X_STALL_SENSITIVITY
+
     - Set the default voltage to DC supply voltage
       - Configuration_adv.h：#define CHOPPER_TIMING CHOPPER_DEFAULT_12V //According to DC supply
+
     - Set Enable SENSORLESS_HOMING
       - Configuration_adv.h：#define SENSORLESS_HOMING 
+
     - Set blocking threshold,more bigger more sensitive
       - Configuration_adv.h：#define X_STALL_SENSITIVITY  **125** //According to your 3d printer
