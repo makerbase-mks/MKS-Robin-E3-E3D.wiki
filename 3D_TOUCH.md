@@ -63,7 +63,7 @@
 - 12.Add  "**set_bed_leveling_enabled(true);**" at the end of file:"**src -> gcode -> calibrate -> G28.cpp**" 
 
 # 3D Touch replace z-axis endstop
--  According to the "3D Touch replace z-axis endstop" requirements Connect motherboard
+-  According to the "3D Touch replace z-axis endstop" requirements connect motherboard
 
 -  Firmware setting(after normal firmware setting)
    - Configuration.h 
