@@ -1,5 +1,5 @@
 # Product introduction
-MKS Robin E3 32Bit Control Board, integrated TMC2209 UART Mode, Support SENSORLESS_HOMING (If you need use this function, you need connect DIAG by Shorting cap), motherboards's size are compatible with Ender3 machines, CR-10 machines
+MKS Robin E3 32Bit Control Board, integrated 4 TMC2209 UART Mode, Support SENSORLESS_HOMING (If you need use this function, you need connect DIAG by Shorting cap), motherboards's size are compatible with Ender3 machines, CR-10 machines
 
 # Features
 - ARM® 32-bit Cortex®-M3 CPU STM32F103RCT6, 72 MHz maximum frequency
@@ -10,7 +10,7 @@ MKS Robin E3 32Bit Control Board, integrated TMC2209 UART Mode, Support SENSORLE
 - Integrated 4 TMC2209 UART Mode drive and Support SENSORLESS_HOMING
 - 3D TOUCH leveling
 - Filament detection
-- Support Neopixel light strip, W2812B and so on
+- Support Neopixel light strip, WS2812B and so on
 - Support Ender3 LCD12864 display and CR-10 LCD12864 display
 - Marlin2.0 firmware
 - TF card update firmware
