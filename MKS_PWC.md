@@ -2,9 +2,9 @@
 - MKS PWC on Aliexpress  [MKS PWC](https://www.aliexpress.com/item/32853300039.html)
 
 # Video Tutorials
-- If display is LCD12864. It can be referred to [LCD12864 PWC](https://www.youtube.com/watch?v=_5F-S-nQG0s)
+- If display screen is LCD12864. It can be referred to [LCD12864 PWC](https://www.youtube.com/watch?v=_5F-S-nQG0s)
 
-- If display is MKS TFT35. It can be referred to [MKS TFT35 PWC](https://www.youtube.com/watch?v=LgAlTOVyiQk)
+- If display screen is MKS TFT35. It can be referred to [MKS TFT35 PWC](https://www.youtube.com/watch?v=LgAlTOVyiQk)
 
 # Work with LCD12864
 - Wiring:
@@ -19,19 +19,19 @@
     -  Add the following text in pins_MKS_ROBIN_E3_common.h：
     ```
     #if ENABLED(PSU_CONTROL)
-    #ifndef PS_ON_PIN
-      #define PS_ON_PIN         PC5    //PW_OFF, you can change it to other pin
-    #endif
-    #ifndef KILL_PIN
-      #define KILL_PIN          PB10    //PW_DET, you can change it to other pin
-    #endif
-    #define KILL_PIN_INVERTING  true     //true : HIGH level trigger
+      #ifndef PS_ON_PIN
+        #define PS_ON_PIN         PC5    //PW_OFF, you can change it to other pin
+      #endif
+      #ifndef KILL_PIN
+        #define KILL_PIN          PB10    //PW_DET, you can change it to other pin
+      #endif
+      #define KILL_PIN_INVERTING  true     //true : HIGH level trigger
     #endif
     ```
 
 - How to use it
     -  Add " **M81** " at the end of the gcode file
-    -  When the gcode file is printed,3d printer will automatically turning off
+    -  When the gcode file is printed, 3d printer will automatically turning off
 
 # Work with MKS TFT35
 - Wiring:
@@ -57,5 +57,3 @@
 
 - How to use it
     -  When printing,Select Option in the print interface and set the PWC button Manual to Auto
-
-
