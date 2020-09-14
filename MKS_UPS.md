@@ -2,12 +2,12 @@
 - MKS UPS on Aliexpress  [MKS UPS](https://www.aliexpress.com/item/4000910659196.html)
 
 # Video Tutorials
-- If display is LCD12864. It can be referred to [LCD12864 UPS](https://www.youtube.com/watch?v=kjijfYPJccI)
+- If display screen is LCD12864. It can be referred to [LCD12864 UPS](https://www.youtube.com/watch?v=kjijfYPJccI)
 
-- If display is MKS TFT35. It can be referred to [MKS TFT35 UPS](https://www.youtube.com/watch?v=ZRHTnbK3fGM)
+- If display screen is MKS TFT35. It can be referred to [MKS TFT35 UPS](https://www.youtube.com/watch?v=ZRHTnbK3fGM)
 
 # Notice
-- MKS UPS12V can only be used for DC12V power,MKS UPS24V can only be used for DC24V power.
+- MKS UPS12V can only be used for DC12V power, MKS UPS24V can only be used for DC24V power.
 
 # Working process
 - When AC power supply is cut off, the MKS UPS detects it and send signal to motherboard;
