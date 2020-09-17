@@ -1,4 +1,4 @@
-# description
+# Description
 
 - MKS Robin E3 has integrated 4 TMC2209 UART Mode driver
 
