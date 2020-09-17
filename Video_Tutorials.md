@@ -1,4 +1,6 @@
-- [How to setup](https://www.youtube.com/watch?v=E8DNAklq9eE),This is a basic tutorial showing how to setup the MKS SGEN v2.0 with Marlin firmware and VScode with PlatformIO IDE. Thank you Edward Braiman. 
+- [Robin E3D description](https://www.youtube.com/watch?v=_x1TzdqGZdo&feature=youtu.be&tdsourcetag=s_pctim_aiomsg).
+
+- [Ruiraptor's introduction](https://www.youtube.com/watch?v=k9A8JYxBvqE),Thank you very much  ruiraptor. 
 
 - [Used with TMC2208](https://www.youtube.com/watch?v=6RcrgmNvyeA)
 
