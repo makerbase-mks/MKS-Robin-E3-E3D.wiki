@@ -21,7 +21,6 @@ MKS Robin E3 E3D 32Bit Control Board 3D Printer parts with tmc2209 Uart mode dri
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
-  - [Neopixel lights](Neopixel_lights)
 - [Video Tutorials](Video_Tutorials)
 - Extended use
 - FAQ
