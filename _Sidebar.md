@@ -15,6 +15,5 @@
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
-  - [Neopixel lights](Neopixel_lights)
 - [Video Tutorials](Video_Tutorials)
 - [FAQ Tutorials](FAQ_Tutorials)
