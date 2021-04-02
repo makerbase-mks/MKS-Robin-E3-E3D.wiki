@@ -13,8 +13,7 @@
 - MKS TFT35 and MKS Robin E3/E3D each has its own firmware. Before test, MKS TFT35 and MKS Robin E3/E3D must have refresh firmware.
 
 - IF you use official marlin on MKS Robin E3/E3D, you need change parameters suitable for communication with MKS TFT35:
-    - Set #define SERIAL_PORT **-1**  in configuration.h
-    - Set #define SERIAL_PORT_2 **1**   in configuration.h
+    - Set #define SERIAL_PORT **1**  in configuration.h
 
 - When testing or using MKS TFT35, MKS Robin E3/E3D should not be connected with USB cable because of serial port conflict
 
