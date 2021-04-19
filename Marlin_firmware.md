@@ -26,8 +26,7 @@ You can directly configure the firmware with the desired parameters from your br
   - configuration.h: Setting MOTHERBOARD
     - Use MKS Robin E3: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3**"
     - Use MKS Robin E3: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3D**"
-  - configuration.h:"#define SERIAL_PORT **-1**"
-  - configuration.h:"#define SERIAL_PORT_2 **1**" // for communication with MKS TFT series
+  - configuration.h:"#define SERIAL_PORT **1**" //For USB connect or AUX-1(MKS TFT)
 
 - IF you download the version of MKS, the basic configure is ok, you only change motherboard type according to your board
 
