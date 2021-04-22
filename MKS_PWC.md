@@ -14,7 +14,7 @@
 - Firmware setting
     -  In Configuration.h：
        - Enable #define PSU_CONTROL
-       - Set #define PSU_ACTIVE_HIGH true
+       - Set #define PSU_ACTIVE_STATE   HIGH
 
     -  Add the following text in pins_MKS_ROBIN_E3_common.h：
     ```
@@ -26,6 +26,7 @@
         #define KILL_PIN          PB10    //PW_DET, you can change it to other pin
       #endif
       #define KILL_PIN_INVERTING  true     //true : HIGH level trigger
+      #define KILL_PIN_STATE      KILL_PIN_INVERTING  
     #endif
     ```
 
