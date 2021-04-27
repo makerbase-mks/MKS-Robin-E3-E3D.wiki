@@ -42,7 +42,7 @@
 - Firmware settings
     -  In Configuration.h：
        - Enable #define PSU_CONTROL
-       - Set #define PSU_ACTIVE_HIGH true
+       - Set #define PSU_ACTIVE_STATE   HIGH
 
     -  Add the following text in pins_MKS_ROBIN_E3_common.h：
     ```
