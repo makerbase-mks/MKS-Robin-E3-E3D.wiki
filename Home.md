@@ -24,3 +24,4 @@ MKS Robin E3 E3D 32Bit Control Board 3D Printer parts with tmc2209 Uart mode dri
 - [Video Tutorials](Video_Tutorials)
 - Extended use
 - FAQ
+  - [About the FYSETC Mini 12864 v2.1, BTT Mini 12864 v1.0](FYSETC_BTT_MINI12864)
