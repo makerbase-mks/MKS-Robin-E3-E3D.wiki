@@ -17,3 +17,4 @@
   - [MKS FES](MKS_FES)
 - [Video Tutorials](Video_Tutorials)
 - [FAQ Tutorials](FAQ_Tutorials)
+  - [About the FYSETC Mini 12864 v2.1, BTT Mini 12864 v1.0](FYSETC_BTT_MINI12864)
