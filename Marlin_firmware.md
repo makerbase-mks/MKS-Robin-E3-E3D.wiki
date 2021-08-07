@@ -26,10 +26,10 @@ You can directly configure the firmware with the desired parameters from your br
   - configuration.h: Setting MOTHERBOARD
     - Use V1.0 vserion hardware
       - Use MKS Robin E3: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3**"
-      - Use MKS Robin E3: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3D**"
+      - Use MKS Robin E3D: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3D**"
     - Use V1.1 version hardware
       - Use MKS Robin E3: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3_V1_1**"
-      - Use MKS Robin E3: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3D_V1_1**"
+      - Use MKS Robin E3D: "#define MOTHERBOARD **BOARD_MKS_ROBIN_E3D_V1_1**"
   - configuration.h:"#define SERIAL_PORT **1**" //For USB connect or AUX-1(MKS TFT)
 
 - IF you download the version of MKS, the basic configure is ok, you only change motherboard type according to your board
