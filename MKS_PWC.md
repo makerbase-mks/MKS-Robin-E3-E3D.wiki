@@ -26,8 +26,7 @@
     #ifndef KILL_PIN
       #define KILL_PIN          PB10    //PW_DET, you can change it to other pin
     #endif
-    #define KILL_PIN_INVERTING  true     //true : HIGH level trigger
-    #define KILL_PIN_STATE      KILL_PIN_INVERTING  
+    #define KILL_PIN_STATE      true     //true : HIGH level trigger
   #endif
   ```
 
