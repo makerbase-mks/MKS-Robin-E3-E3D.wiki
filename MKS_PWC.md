@@ -10,6 +10,7 @@
 - Wiring:
   - MKS PWC's PW_OFF connect to Robin E3/E3D's PA14
   - MKS PWC's PW_DET connect to Robin E3/E3D's MT_DET(PB10)
+  - Tips: PW_OFF's and PW_DET's Red cable doesn't connect to anything , green cable connect to signal, black cable connect to GND
   - About MKS PWC on E3/E3D board label refer to hardware Image
 
 - Firmware setting
